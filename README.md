@@ -68,6 +68,6 @@ assets/     css/style.css, js/app.js (semua halaman), js/builder.js, img/product
 database.sql
 ```
 
-## Konsep keamanan yang dipakai (bagus untuk laporan)
+## Konsep keamanan yang dipakai 
 Prepared statement PDO (anti SQL injection), `e()` / htmlspecialchars (anti XSS), token CSRF di semua form,
 `password_hash` / `password_verify`, `session_regenerate_id` saat login, transaksi database + cek stok saat checkout.

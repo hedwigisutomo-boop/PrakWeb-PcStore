@@ -14,7 +14,8 @@ Akun demo: `user@rakitku.test` / `user123`  |  admin: `admin@rakitku.test` / `ad
 
 Jika folder tidak bernama `pcstore`, ubah `BASE_URL` di `config/config.php` dan path 404 di `.htaccess`.
 
-## Peta file: mau mengubah apa -> buka file mana
+## Peta file: mau mengubah apa -> buka file managit init -b main
+
 | Ingin mengubah | File |
 |---|---|
 | Nama toko, alamat, telepon, email | `config/config.php` |

@@ -1,0 +1,3 @@
+# Aktif otomatis di XAMPP (Apache). Jika ganti nama folder project, ubah path 404 di bawah.
+Options -Indexes
+ErrorDocument 404 /pcstore/404.php

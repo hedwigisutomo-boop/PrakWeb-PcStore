@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($phone !== '' && !preg_match('/^[0-9+\-\s]{8,20}$/', $phone)) { $errors['phone'] = 'Nomor telepon tidak valid.'; }
         if (!$errors) {
             db()->prepare('UPDATE users SET name = ?, phone = ?, address = ? WHERE id = ?')
->execute([$name, $phone ?: null, $address ?: null, $me['id']]);
+            ->execute([$name, $phone ?: null, $address ?: null, $me['id']]);
             flash('success', 'Profil berhasil diperbarui.');
             redirect('profile.php?tab=profile');
         }
